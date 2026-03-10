@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Important Question ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ff9ecf, #ffd6e7);
+            font-family: Arial;
+        }
+        
+        .card {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        button {
+            padding: 12px 25px;
+            margin: 10px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        
+        #yes {
+            background: #ff4d88;
+            color: white;
+        }
+        
+        #no {
+            background: #ddd;
+            position: absolute;
+        }
+        
+        #message {
+            font-size: 28px;
+            color: #ff2e6e;
+            display: none;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="card">
+        <h2>Will you be my girlfriend? ❤️</h2>
+
+        <button id="yes">YES 💖</button>
+        <button id="no">NO 😢</button>
+
+        <div id="message">Yayyyy! I knew it! ❤️</div>
+    </div>
+
+    <script>
+        const noBtn = document.getElementById("no");
+
+        noBtn.addEventListener("mouseover", () => {
+            const x = Math.random() * 300;
+            const y = Math.random() * 200;
+
+            noBtn.style.transform = `translate(${x}px, ${y}px)`;
+        });
+
+        document.getElementById("yes").onclick = function() {
+            document.querySelector(".card").innerHTML =
+                "<h1>Yayyyy! I knew it! ❤️</h1>";
+        }
+    </script>
+
+</body>
+
+</html>
